@@ -1,0 +1,35 @@
+# ── Entornos virtuales ──────────────────────────────────────────────
+.venv312/
+.venv/
+venv/
+env/
+
+# ── Repo anidado con remoto propio (ya versionado por separado) ─────
+papa/
+
+# ── Datos crudos / pesados (NO versionar, exceden limite de GitHub) ─
+working/csv/
+
+# ── Salidas de modelos / artefactos entrenados ──────────────────────
+output_RF_conditioned/
+output*/
+*.joblib
+*.pkl
+RF_*_optuna_*.json
+
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ── Scratch / extracciones temporales de esta sesion ────────────────
+cell19.txt
+cell22.txt
+cell22_out.txt
+nb_cells/
+nb_cells_detail.txt
+nb_overview.txt
+
+# ── OS / editor ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
